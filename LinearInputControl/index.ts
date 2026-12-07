@@ -50,7 +50,7 @@ export class LinearInputControl implements ComponentFramework.StandardControl<II
             ? context.parameters.controlValue.formatted
             : "0"
         );
-        this.labelElement.innerHTML = context.parameters.controlValue.formatted
+        this.labelElement.textContent = context.parameters.controlValue.formatted
             ? context.parameters.controlValue.formatted
             : "0";
         // appending the HTML elements to the control's HTML container element.
@@ -61,7 +61,7 @@ export class LinearInputControl implements ComponentFramework.StandardControl<II
 
 public refreshData(evt: Event): void {
     this._value = this.inputElement.value as any as number;
-    this.labelElement.innerHTML = this.inputElement.value;
+    this.labelElement.textContent = this.inputElement.value;
     this._notifyOutputChanged();
 }
 
